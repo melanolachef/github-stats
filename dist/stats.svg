@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="174" viewBox="0 0 460 174" fill="none" role="img" aria-label="Lucas&#39; GitHub Stats">
+  <title>Lucas&#39; GitHub Stats</title>
+  <defs>
+    <clipPath id="stats-card">
+      <rect x="0.5" y="0.5" width="459" height="173" rx="8"/>
+    </clipPath>
+    <linearGradient id="stats-accent" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2c249"/>
+      <stop offset="100%" stop-color="#e04754"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 600; }
+    .muted { font-size: 12px; font-weight: 500; }
+    .label { font-size: 12.5px; font-weight: 500; }
+    .value { font-size: 13px; font-weight: 700; }
+    .fade { opacity: 0; animation: fadeIn 0.45s ease forwards; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <rect x="0.5" y="0.5" width="459" height="173" rx="8" fill="#0e0d11" stroke="#3a3122"/>
+  <rect x="0.5" y="0.5" width="459" height="2.5" fill="url(#stats-accent)" clip-path="url(#stats-card)"/>
+  <text x="24" y="32" class="font title" fill="#f2c249">Lucas&#39; GitHub Stats</text>
+  <text x="436" y="32" text-anchor="end" class="font muted" fill="#a1988e">@melanolachef</text>
+  <line x1="24" y1="46" x2="436" y2="46" stroke="#3a3122" stroke-opacity="0.65"/>
+  <g class="fade" style="animation-delay: 120ms">
+    <g transform="translate(24, 78)">
+      <path transform="translate(0, -12)" fill="#e04754" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+      <text x="24" y="0" class="font label" fill="#a1988e">Total Stars</text>
+    </g>
+    <text x="214" y="78" text-anchor="end" class="font value" fill="#f3eee6">6</text>
+  </g>
+  <g class="fade" style="animation-delay: 180ms">
+    <g transform="translate(246, 78)">
+      <path transform="translate(0, -12)" fill="#e04754" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
+      <text x="24" y="0" class="font label" fill="#a1988e">Commits (Year)</text>
+    </g>
+    <text x="436" y="78" text-anchor="end" class="font value" fill="#f3eee6">1.3k</text>
+  </g>
+  <g class="fade" style="animation-delay: 240ms">
+    <g transform="translate(24, 112)">
+      <path transform="translate(0, -12)" fill="#e04754" d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+      <text x="24" y="0" class="font label" fill="#a1988e">Pull Requests</text>
+    </g>
+    <text x="214" y="112" text-anchor="end" class="font value" fill="#f3eee6">318</text>
+  </g>
+  <g class="fade" style="animation-delay: 300ms">
+    <g transform="translate(246, 112)">
+      <path transform="translate(0, -12)" fill="#e04754" d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/>
+      <path transform="translate(0, -12)" fill="#e04754" d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
+      <text x="24" y="0" class="font label" fill="#a1988e">Issues</text>
+    </g>
+    <text x="436" y="112" text-anchor="end" class="font value" fill="#f3eee6">117</text>
+  </g>
+  <g class="fade" style="animation-delay: 360ms">
+    <g transform="translate(24, 146)">
+      <path transform="translate(0, -12)" fill="#e04754" d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/>
+      <text x="24" y="0" class="font label" fill="#a1988e">Code Reviews</text>
+    </g>
+    <text x="214" y="146" text-anchor="end" class="font value" fill="#f3eee6">2</text>
+  </g>
+  <g class="fade" style="animation-delay: 420ms">
+    <g transform="translate(246, 146)">
+      <path transform="translate(0, -12)" fill="#e04754" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+      <text x="24" y="0" class="font label" fill="#a1988e">Contributed To</text>
+    </g>
+    <text x="436" y="146" text-anchor="end" class="font value" fill="#f3eee6">15</text>
+  </g>
+</svg>

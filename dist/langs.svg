@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="192" viewBox="0 0 460 192" fill="none" role="img" aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
+  <defs>
+    <clipPath id="langs-card">
+      <rect x="0.5" y="0.5" width="459" height="191" rx="8"/>
+    </clipPath>
+    <clipPath id="lang-bar">
+      <rect x="24" y="50" width="412" height="10" rx="5"/>
+    </clipPath>
+    <linearGradient id="langs-accent" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2c249"/>
+      <stop offset="100%" stop-color="#e04754"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 600; }
+    .muted { font-size: 12px; font-weight: 500; }
+    .lang { font-size: 12.5px; font-weight: 600; }
+    .pct { font-size: 12px; font-weight: 500; }
+    .fade { opacity: 0; animation: fadeIn 0.45s ease forwards; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <rect x="0.5" y="0.5" width="459" height="191" rx="8" fill="#0e0d11" stroke="#3a3122"/>
+  <rect x="0.5" y="0.5" width="459" height="2.5" fill="url(#langs-accent)" clip-path="url(#langs-card)"/>
+  <text x="24" y="32" class="font title" fill="#f2c249">Most Used Languages</text>
+  <text x="436" y="32" text-anchor="end" class="font muted" fill="#a1988e">39 repos</text>
+  <rect x="24" y="50" width="412" height="10" rx="5" fill="#1e1b22"/>
+  <g clip-path="url(#lang-bar)">
+    <rect x="24.00" y="50" width="96.53" height="10" fill="#dea584"/>
+    <rect x="120.53" y="50" width="90.91" height="10" fill="#f1e05a"/>
+    <rect x="211.44" y="50" width="86.83" height="10" fill="#e34c26"/>
+    <rect x="298.27" y="50" width="82.07" height="10" fill="#3178c6"/>
+    <rect x="380.34" y="50" width="26.27" height="10" fill="#b07219"/>
+    <rect x="406.61" y="50" width="19.12" height="10" fill="#663399"/>
+    <rect x="425.73" y="50" width="10.27" height="10" fill="#8b949e"/>
+  </g>
+  <g class="fade" style="animation-delay: 120ms">
+    <circle cx="29" cy="86" r="5" fill="#dea584"/>
+    <text x="42" y="90" class="font lang" fill="#f3eee6">Rust</text>
+    <text x="216" y="90" text-anchor="end" class="font pct" fill="#a1988e">23.4%</text>
+  </g>
+  <g class="fade" style="animation-delay: 170ms">
+    <circle cx="249" cy="86" r="5" fill="#f1e05a"/>
+    <text x="262" y="90" class="font lang" fill="#f3eee6">JavaScript</text>
+    <text x="436" y="90" text-anchor="end" class="font pct" fill="#a1988e">22.1%</text>
+  </g>
+  <g class="fade" style="animation-delay: 220ms">
+    <circle cx="29" cy="112" r="5" fill="#e34c26"/>
+    <text x="42" y="116" class="font lang" fill="#f3eee6">HTML</text>
+    <text x="216" y="116" text-anchor="end" class="font pct" fill="#a1988e">21.1%</text>
+  </g>
+  <g class="fade" style="animation-delay: 270ms">
+    <circle cx="249" cy="112" r="5" fill="#3178c6"/>
+    <text x="262" y="116" class="font lang" fill="#f3eee6">TypeScript</text>
+    <text x="436" y="116" text-anchor="end" class="font pct" fill="#a1988e">19.9%</text>
+  </g>
+  <g class="fade" style="animation-delay: 320ms">
+    <circle cx="29" cy="138" r="5" fill="#b07219"/>
+    <text x="42" y="142" class="font lang" fill="#f3eee6">Java</text>
+    <text x="216" y="142" text-anchor="end" class="font pct" fill="#a1988e">6.4%</text>
+  </g>
+  <g class="fade" style="animation-delay: 370ms">
+    <circle cx="249" cy="138" r="5" fill="#663399"/>
+    <text x="262" y="142" class="font lang" fill="#f3eee6">CSS</text>
+    <text x="436" y="142" text-anchor="end" class="font pct" fill="#a1988e">4.6%</text>
+  </g>
+  <g class="fade" style="animation-delay: 420ms">
+    <circle cx="29" cy="164" r="5" fill="#8b949e"/>
+    <text x="42" y="168" class="font lang" fill="#f3eee6">Other</text>
+    <text x="216" y="168" text-anchor="end" class="font pct" fill="#a1988e">2.5%</text>
+  </g>
+</svg>
