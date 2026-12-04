@@ -73,6 +73,9 @@ func TestRenderStatsAndLanguages(t *testing.T) {
 		if strings.Contains(string(langsSVG), "& Rust") {
 			t.Errorf("unexpected raw ampersand in langs SVG")
 		}
+		if !strings.Contains(string(langsSVG), `height="174"`) {
+			t.Errorf("expected langs SVG height 174 to match stats card")
+		}
 		if strings.Contains(string(langsSVG), `fill="invalid"`) {
 			t.Errorf("expected invalid color to be sanitized")
 		}

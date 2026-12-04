@@ -47,17 +47,14 @@ func TestBuildAggregatesAndBucketsOther(t *testing.T) {
 	if got.Stars != 20 || got.Forks != 4 || got.Repos != 2 {
 		t.Fatalf("unexpected totals: %+v", got)
 	}
-	if len(got.Languages) != 3 {
-		t.Fatalf("expected 3 language entries (2 top + Other), got %d: %+v", len(got.Languages), got.Languages)
+	if len(got.Languages) != 2 {
+		t.Fatalf("expected 2 language entries (1 top + Other), got %d: %+v", len(got.Languages), got.Languages)
 	}
 	if got.Languages[0].Name != "Go" || math.Abs(got.Languages[0].Percent-70.0) > 0.01 {
 		t.Errorf("unexpected first language: %+v", got.Languages[0])
 	}
-	if got.Languages[1].Name != "TypeScript" || math.Abs(got.Languages[1].Percent-20.0) > 0.01 {
-		t.Errorf("unexpected second language: %+v", got.Languages[1])
-	}
-	if got.Languages[2].Name != "Other" || math.Abs(got.Languages[2].Percent-10.0) > 0.01 {
-		t.Errorf("unexpected Other bucket: %+v", got.Languages[2])
+	if got.Languages[1].Name != "Other" || math.Abs(got.Languages[1].Percent-30.0) > 0.01 {
+		t.Errorf("unexpected Other bucket: %+v", got.Languages[1])
 	}
 }
 

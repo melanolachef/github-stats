@@ -208,7 +208,7 @@ func RenderLanguages(s stats.Summary, theme Theme) ([]byte, error) {
 		if col == 1 {
 			baseX = 244
 		}
-		y := 90 + row*26
+		y := 90 + row*28
 		items = append(items, langItem{
 			Name:       truncate(lang.Name, 18),
 			Color:      color,
@@ -222,10 +222,11 @@ func RenderLanguages(s stats.Summary, theme Theme) ([]byte, error) {
 		})
 	}
 
-	height := 108
+	const minHeight = 174
+	height := minHeight
 	if len(items) > 0 {
 		rows := (len(items) + 1) / 2
-		height = 90 + (rows-1)*26 + 24
+		height = max(minHeight, 90+(rows-1)*28+28)
 	}
 
 	var buf bytes.Buffer

@@ -132,11 +132,15 @@ func Build(p *github.Profile, opts Options) Summary {
 	}
 
 	if len(all) > topN {
+		keep := topN - 1
+		if keep < 1 {
+			keep = 1
+		}
 		otherBytes := 0
-		for _, l := range all[topN:] {
+		for _, l := range all[keep:] {
 			otherBytes += l.Bytes
 		}
-		all = all[:topN]
+		all = all[:keep]
 		if otherBytes > 0 {
 			all = append(all, Language{
 				Name:    "Other",
