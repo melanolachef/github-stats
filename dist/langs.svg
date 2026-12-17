@@ -27,41 +27,41 @@
   <text x="436" y="32" text-anchor="end" class="font muted" fill="#a1988e">34 repos</text>
   <rect x="24" y="50" width="412" height="10" rx="5" fill="#1e1b22"/>
   <g clip-path="url(#lang-bar)">
-    <rect x="24.00" y="50" width="135.65" height="10" fill="#dea584"/>
-    <rect x="159.65" y="50" width="84.54" height="10" fill="#f1e05a"/>
-    <rect x="244.19" y="50" width="82.21" height="10" fill="#e34c26"/>
-    <rect x="326.40" y="50" width="26.77" height="10" fill="#2379F4"/>
-    <rect x="353.17" y="50" width="24.88" height="10" fill="#b07219"/>
-    <rect x="378.05" y="50" width="57.95" height="10" fill="#8b949e"/>
+    <rect x="24.00" y="50" width="145.99" height="10" fill="#dea584"/>
+    <rect x="169.99" y="50" width="77.13" height="10" fill="#f1e05a"/>
+    <rect x="247.12" y="50" width="75.01" height="10" fill="#e34c26"/>
+    <rect x="322.13" y="50" width="38.30" height="10" fill="#2379F4"/>
+    <rect x="360.43" y="50" width="22.70" height="10" fill="#b07219"/>
+    <rect x="383.12" y="50" width="52.88" height="10" fill="#8b949e"/>
   </g>
   <g class="fade" style="animation-delay: 120ms">
     <circle cx="29" cy="86" r="5" fill="#dea584"/>
     <text x="42" y="90" class="font lang" fill="#f3eee6">Rust</text>
-    <text x="216" y="90" text-anchor="end" class="font pct" fill="#a1988e">32.9%</text>
+    <text x="216" y="90" text-anchor="end" class="font pct" fill="#a1988e">35.4%</text>
   </g>
   <g class="fade" style="animation-delay: 170ms">
     <circle cx="249" cy="86" r="5" fill="#f1e05a"/>
     <text x="262" y="90" class="font lang" fill="#f3eee6">JavaScript</text>
-    <text x="436" y="90" text-anchor="end" class="font pct" fill="#a1988e">20.5%</text>
+    <text x="436" y="90" text-anchor="end" class="font pct" fill="#a1988e">18.7%</text>
   </g>
   <g class="fade" style="animation-delay: 220ms">
     <circle cx="29" cy="114" r="5" fill="#e34c26"/>
     <text x="42" y="118" class="font lang" fill="#f3eee6">HTML</text>
-    <text x="216" y="118" text-anchor="end" class="font pct" fill="#a1988e">20.0%</text>
+    <text x="216" y="118" text-anchor="end" class="font pct" fill="#a1988e">18.2%</text>
   </g>
   <g class="fade" style="animation-delay: 270ms">
     <circle cx="249" cy="114" r="5" fill="#2379F4"/>
     <text x="262" y="118" class="font lang" fill="#f3eee6">Slint</text>
-    <text x="436" y="118" text-anchor="end" class="font pct" fill="#a1988e">6.5%</text>
+    <text x="436" y="118" text-anchor="end" class="font pct" fill="#a1988e">9.3%</text>
   </g>
   <g class="fade" style="animation-delay: 320ms">
     <circle cx="29" cy="142" r="5" fill="#b07219"/>
     <text x="42" y="146" class="font lang" fill="#f3eee6">Java</text>
-    <text x="216" y="146" text-anchor="end" class="font pct" fill="#a1988e">6.0%</text>
+    <text x="216" y="146" text-anchor="end" class="font pct" fill="#a1988e">5.5%</text>
   </g>
   <g class="fade" style="animation-delay: 370ms">
     <circle cx="249" cy="142" r="5" fill="#8b949e"/>
     <text x="262" y="146" class="font lang" fill="#f3eee6">Other</text>
-    <text x="436" y="146" text-anchor="end" class="font pct" fill="#a1988e">14.1%</text>
+    <text x="436" y="146" text-anchor="end" class="font pct" fill="#a1988e">12.8%</text>
   </g>
 </svg>
