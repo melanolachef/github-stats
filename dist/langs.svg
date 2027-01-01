@@ -27,22 +27,22 @@
   <text x="436" y="32" text-anchor="end" class="font muted" fill="#a1988e">35 repos</text>
   <rect x="24" y="50" width="412" height="10" rx="5" fill="#1e1b22"/>
   <g clip-path="url(#lang-bar)">
-    <rect x="24.00" y="50" width="147.73" height="10" fill="#dea584"/>
-    <rect x="171.73" y="50" width="76.39" height="10" fill="#f1e05a"/>
-    <rect x="248.11" y="50" width="74.31" height="10" fill="#e34c26"/>
-    <rect x="322.42" y="50" width="37.93" height="10" fill="#2379F4"/>
-    <rect x="360.35" y="50" width="22.48" height="10" fill="#b07219"/>
-    <rect x="382.82" y="50" width="53.18" height="10" fill="#8b949e"/>
+    <rect x="24.00" y="50" width="147.28" height="10" fill="#dea584"/>
+    <rect x="171.28" y="50" width="77.17" height="10" fill="#f1e05a"/>
+    <rect x="248.44" y="50" width="74.33" height="10" fill="#e34c26"/>
+    <rect x="322.77" y="50" width="37.81" height="10" fill="#2379F4"/>
+    <rect x="360.58" y="50" width="22.41" height="10" fill="#b07219"/>
+    <rect x="382.99" y="50" width="53.01" height="10" fill="#8b949e"/>
   </g>
   <g class="fade" style="animation-delay: 120ms">
     <circle cx="29" cy="86" r="5" fill="#dea584"/>
     <text x="42" y="90" class="font lang" fill="#f3eee6">Rust</text>
-    <text x="216" y="90" text-anchor="end" class="font pct" fill="#a1988e">35.9%</text>
+    <text x="216" y="90" text-anchor="end" class="font pct" fill="#a1988e">35.7%</text>
   </g>
   <g class="fade" style="animation-delay: 170ms">
     <circle cx="249" cy="86" r="5" fill="#f1e05a"/>
     <text x="262" y="90" class="font lang" fill="#f3eee6">JavaScript</text>
-    <text x="436" y="90" text-anchor="end" class="font pct" fill="#a1988e">18.5%</text>
+    <text x="436" y="90" text-anchor="end" class="font pct" fill="#a1988e">18.7%</text>
   </g>
   <g class="fade" style="animation-delay: 220ms">
     <circle cx="29" cy="114" r="5" fill="#e34c26"/>
@@ -57,7 +57,7 @@
   <g class="fade" style="animation-delay: 320ms">
     <circle cx="29" cy="142" r="5" fill="#b07219"/>
     <text x="42" y="146" class="font lang" fill="#f3eee6">Java</text>
-    <text x="216" y="146" text-anchor="end" class="font pct" fill="#a1988e">5.5%</text>
+    <text x="216" y="146" text-anchor="end" class="font pct" fill="#a1988e">5.4%</text>
   </g>
   <g class="fade" style="animation-delay: 370ms">
     <circle cx="249" cy="142" r="5" fill="#8b949e"/>
